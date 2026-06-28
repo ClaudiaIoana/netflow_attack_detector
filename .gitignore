@@ -1,0 +1,12 @@
+# Python / Django
+*.pyc
+__pycache__/
+db.sqlite3
+venv/
+.venv/
+.env
+
+# React / Node
+node_modules/
+build/
+.env.local
